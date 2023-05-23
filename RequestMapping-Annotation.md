@@ -6,3 +6,5 @@
 
 Whenever you want to define baseurl for all Rest API within Controller classs then you can use define controller with @RestMapping Annotation 
  
+
+If you dont provide HTTP method in RequestMapping annotation then its take GET HTTP method as default
