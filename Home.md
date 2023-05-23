@@ -16,7 +16,7 @@ The @Autowired annotation is used in constructor injection, setter injection and
 @Qualifier annotation is used in conjunction with autowired to avoid confusion when we have two or more beans configured for same types.
 
 
-![RestController](https://github.com/pradip-ws/spring-boot-annotations/assets/92502907/de7a9503-9915-4263-ad4d-4f4b73a64611)
+
 
 
 **@Primary annotation**
@@ -99,3 +99,4 @@ We can use @Value annotation and Environment class to read the property files.
 4. We typically use @Controller in combination with a @RequestMapping annotation for request handling methods.
 
 
+![RestController](https://github.com/pradip-ws/spring-boot-annotations/assets/92502907/de7a9503-9915-4263-ad4d-4f4b73a64611)
